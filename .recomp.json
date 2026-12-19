@@ -5,7 +5,7 @@
   "project": "caladrius_x360_remix",
   "status": "exploring",
   "approach": "Recover readable source and compare compiled functions against the original program.",
-  "notes": "Snapshot 2026-12-14: 7,281/25,625 rows marked matched; 251,164/5,143,560 recorded bytes (4.88%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Public source or a release is still needed for listing.",
+  "notes": "Snapshot 2026-12-19: 11,100/25,625 rows marked matched; 581,472/5,143,560 recorded bytes (11.30%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Public source or a release is still needed for listing.",
   "$schema": "https://recomp.fyi/schema/v1.json",
   "x-publication-approved": true,
   "x-disposition": "published"
